@@ -1,5 +1,5 @@
-# AC Wind Analysis
+# Анализ ветра в дренаже кондиционера
 
-An interactive Russian-language analysis of wind blowing into an air-conditioner drain: the pressure physics, a configurable model, outlet designs, and practical recommendations for a Temirtau home.
+Интерактивный разбор того, как ветер задувает в дренаж кондиционера: физика давления, настраиваемая модель, варианты выхода трубки и практические рекомендации.
 
-Open [`index.html`](index.html) in a browser.
+[Открыть интерактивный анализ](https://acksakal.github.io/ac-wind-analysis)
